@@ -1,0 +1,26 @@
+<div class="page-badge">🛡 TRANSPARANCE TOTALE</div>
+<h1 class="page-title">Vérifier un Procés-Verbal</h1>
+<p class="page-subtitle">Saisissez l'indentifiant unique de votre bureau pour<br>consulter la preuve crypto graphique.</p>
+ 
+<div class="search-box">
+  <span class="search-icon">🔍</span>
+  <input type="text" placeholder="Entrez le numéro du PV (ex: PV-94012)" [(ngModel)]="pvNumber">
+  <button class="btn-search" (click)="search()">Rechercher</button>
+</div>
+ 
+<div class="certified-card">
+  <div class="cert-icon">✓</div>
+  <h2 class="cert-title">Certifié Blockchain</h2>
+  <p class="cert-desc">Ce document a été scellé cryptographiquement et ne peut être altéré.<br>Vérification du hachage : 100 % Intègre</p>
+  <div class="cert-meta">
+    <div class="cert-meta-item">
+      <div class="cert-meta-label">DATE DE SCEAU</div>
+      <div class="cert-meta-value">12 Avril 2026 -18:45</div>
+    </div>
+    <div class="cert-meta-item">
+      <div class="cert-meta-label">VALIDATOR NODE</div>
+      <div class="cert-meta-value">ELECTORAL-BKO-04</div>
+    </div>
+  </div>
+  <button class="btn-audit" (click)="viewAudit()">Voir l'audit integrale</button>
+</div> 

@@ -1,0 +1,13 @@
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+ 
+.main-content {
+  margin-left: var(--sw);
+  margin-top: 56px;
+  flex: 1;
+  padding: 40px 48px;
+  min-height: calc(100vh - 56px);
+}

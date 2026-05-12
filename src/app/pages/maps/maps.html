@@ -1,0 +1,106 @@
+<h1 class="page-title">Maps Des Bureaux De Vote</h1>
+
+<div class="map-container">
+  <div class="map-placeholder">
+    <!-- Background “satellite” (high-res) placeholder -->
+    <div class="satellite-map" aria-label="Carte satellite centrée sur Bamako">
+      <!-- Interface web interactive (faux UI, visuel) -->
+      <div class="satellite-ui-top">
+        <div class="ui-pill">Satellite</div>
+        <div class="ui-pill">Bamako · Mali</div>
+      </div>
+
+      <div class="satellite-viewport">
+        <!-- faux flux orthographique inclinée (overlay) -->
+        <div class="satellite-texture" aria-hidden="true"></div>
+        <div class="satellite-water" aria-hidden="true"></div>
+        <div class="satellite-urban" aria-hidden="true"></div>
+
+        <!-- Zone d'inondation (boucle du Niger) : overlay souple -->
+        <div class="flood-zone" aria-hidden="true"></div>
+
+        <!-- Pin + popup exactement au centre -->
+        <div class="center-marker" aria-label="Localisation Bamako">
+          <div class="leaflet-marker">
+            <div class="marker-shadow" aria-hidden="true"></div>
+            <div class="marker-pin" aria-hidden="true"></div>
+          </div>
+
+          <div class="marker-popup" role="dialog" aria-label="Popup">
+            <button type="button" class="popup-close" aria-label="Close">X</button>
+            <div class="popup-text">Cliquez sur le bouton croix pour fermer!</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="satellite-ui-corner" aria-hidden="true"></div>
+    </div>
+
+    <!-- (UI controls) -->
+    <div class="map-zoom-controls">
+      <button class="zoom-btn">+</button>
+      <button class="zoom-btn">−</button>
+      <button class="zoom-btn" style="font-size:12px">⊟</button>
+    </div>
+
+    <!-- Pins des bureaux par régions du Mali (sur la “carte”) -->
+    <div class="region-pins" aria-label="Bureaux de vote par région">
+      <!-- Bamako -->
+      <div class="region-pin" style="left:50%; top:50%" title="Bamako">
+        <div class="region-pin-dot" style="background:#1e90ff;"></div>
+      </div>
+
+      <!-- Kayes -->
+      <div class="region-pin" style="left:18%; top:56%" title="Kayes">
+        <div class="region-pin-dot" style="background:#22c55e;"></div>
+      </div>
+
+      <!-- Koulikoro -->
+      <div class="region-pin" style="left:32%; top:52%" title="Koulikoro">
+        <div class="region-pin-dot" style="background:#22c55e;"></div>
+      </div>
+
+      <!-- Sikasso -->
+      <div class="region-pin" style="left:56%; top:68%" title="Sikasso">
+        <div class="region-pin-dot" style="background:#f97316;"></div>
+      </div>
+
+      <!-- Ségou -->
+      <div class="region-pin" style="left:42%; top:60%" title="Ségou">
+        <div class="region-pin-dot" style="background:#f97316;"></div>
+      </div>
+
+      <!-- Mopti -->
+      <div class="region-pin" style="left:46%; top:48%" title="Mopti">
+        <div class="region-pin-dot" style="background:#f97316;"></div>
+      </div>
+
+      <!-- Tombouctou -->
+      <div class="region-pin" style="left:62%; top:34%" title="Tombouctou">
+        <div class="region-pin-dot" style="background:#22c55e;"></div>
+      </div>
+
+      <!-- Gao -->
+      <div class="region-pin" style="left:70%; top:48%" title="Gao">
+        <div class="region-pin-dot" style="background:#22c55e;"></div>
+      </div>
+
+      <!-- Kidal -->
+      <div class="region-pin" style="left:80%; top:30%" title="Kidal">
+        <div class="region-pin-dot" style="background:#22c55e;"></div>
+      </div>
+
+    </div>
+
+
+    <div style="position:absolute;bottom:8px;right:8px;font-size:10px;color:rgba(255,255,255,.25);font-family:Rajdhani">
+      Vue satellite (orthographique) – Bamako
+    </div>
+  </div>
+</div>
+
+<div class="search-box" style="max-width:100%">
+  <span style="color:var(--txt2)">🔍</span>
+  <input type="text" placeholder="Rechercher un bureau">
+</div>
+

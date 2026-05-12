@@ -1,0 +1,18 @@
+<div class="login-container">
+  <div class="login-left">
+    <h1 class="login-title">BIENVENUE</h1>
+    <p class="login-subtitle">S'il vous plait entrez vos coordonées</p>
+
+    <input type="email" class="login-input" placeholder="Email" [(ngModel)]="email">
+    <input type="password" class="login-input" placeholder="Mot de passe" [(ngModel)]="password">
+    <a class="forgot-link">mot de passe oublié</a>
+
+    <button class="btn-login" (click)="login()">Se connecter</button>
+    <p class="register-link">Vous n'avez pas de compte ?, <strong>Inscrivez vous</strong></p>
+  </div>
+
+  <div class="login-right">
+    <div class="login-right-visual">
+      <img src="icon.png" alt="VoteLedger Logo">
+    </div>
+  </div>

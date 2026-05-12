@@ -1,0 +1,24 @@
+<div class="sidebar">
+  <div class="sidebar-nav">
+    <div class="nav-item" [class.active]="currentPage === 'accueil'" 
+         (click)="navigateTo('/accueil')">
+      <span class="nav-icon">⊞</span> Acceuil
+    </div>
+    <div class="nav-item" [class.active]="currentPage === 'maps'" 
+         (click)="navigateTo('/maps')">
+      <span class="nav-icon">🗺</span> Maps Globale
+    </div>
+    <div class="nav-item" [class.active]="currentPage === 'data'" 
+         (click)="navigateTo('/data')">
+      <span class="nav-icon">◎</span> Data en live
+    </div>
+    <div class="nav-item" [class.active]="currentPage === 'verification' || currentPage === 'audit'" 
+         (click)="navigateTo('/verification')">
+      <span class="nav-icon">🛡</span> Verification
+    </div>
+  </div>
+  <div class="sidebar-bottom">
+    <div class="sidebar-link">❓ Support</div>
+    <div class="sidebar-link">📋 Documentation</div>
+  </div>
+</div>

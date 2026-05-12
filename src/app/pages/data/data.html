@@ -1,0 +1,66 @@
+<h1 class="analytics-title">VOTE ANALYTICS</h1>
+<p class="page-subtitle" style="margin-bottom:24px;">Vérification cryptographique en temps réel et flux d'indicateurs.</p>
+ 
+<div class="chart-card">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;flex-wrap:wrap;gap:12px">
+    <span style="font-size:15px;font-weight:700;letter-spacing:1px">Progression des indicateurs cles</span>
+    <div class="kpi-badge">
+      <span class="kpi-dot"></span>
+      Taux de participation
+      <span class="kpi-value">84%</span>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+    <div class="chart-area">
+      <div class="chart-y-labels">
+        <span>100%</span>
+        <span>75%</span>
+        <span>50%</span>
+        <span>25%</span>
+        <span>0%</span>
+      </div>
+      <svg class="chart-svg" viewBox="0 0 300 160" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="cg" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#3b9eff" stop-opacity=".3"/>
+            <stop offset="100%" stop-color="#3b9eff" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <path d="M0,148 L50,130 L100,110 L140,85 L180,55 L220,38 L260,22 L300,8" fill="none" stroke="#3b9eff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0,148 L50,130 L100,110 L140,85 L180,55 L220,38 L260,22 L300,8 L300,160 L0,160Z" fill="url(#cg)"/>
+        <circle cx="300" cy="8" r="5" fill="#3b9eff"/>
+      </svg>
+    </div>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>REGION</th>
+          <th>INDICATEUR</th>
+          <th>VALEUR</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let item of analyticsData">
+          <td>{{ item.region }}</td>
+          <td>{{ item.indicator }}</td>
+          <td>{{ item.value }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+ 
+<div class="stats-row">
+  <div class="stat-card">
+    <div class="stat-label">TOTAL DES VOTES</div>
+    <div class="stat-value">2.842.109</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">FREQUENCE DU BLOCKCHAIN</div>
+    <div class="stat-value">12,3s</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">EFFICACITE DES NOEUDS</div>
+    <div class="stat-value">98,1%</div>
+  </div>
+</div>

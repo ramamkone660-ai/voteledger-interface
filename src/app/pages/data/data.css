@@ -1,0 +1,111 @@
+.chart-card {
+  background: var(--bgc);
+  border: 1px solid var(--bdr);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+ 
+.kpi-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--bgc2);
+  border: 1px solid var(--bdr);
+  border-radius: 50px;
+  padding: 8px 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
+ 
+.kpi-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+ 
+.kpi-value {
+  color: var(--blue);
+  font-size: 18px;
+  margin-left: 8px;
+}
+ 
+.chart-area {
+  height: 180px;
+  position: relative;
+  padding-left: 42px;
+}
+ 
+.chart-svg {
+  width: 100%;
+  height: 100%;
+}
+ 
+.chart-y-labels {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 10px;
+  color: var(--txt2);
+}
+ 
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+ 
+.data-table th {
+  text-align: left;
+  padding: 10px 14px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--txt2);
+  border-bottom: 1px solid var(--bdr);
+}
+ 
+.data-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(42, 42, 58, 0.5);
+  font-weight: 600;
+}
+ 
+.data-table td:last-child {
+  color: var(--blue);
+  font-family: 'Share Tech Mono', monospace;
+}
+ 
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+ 
+.stat-card {
+  background: var(--bgc);
+  border: 1px solid var(--bdr);
+  border-radius: 14px;
+  padding: 24px;
+}
+ 
+.stat-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--txt2);
+  margin-bottom: 10px;
+}
+ 
+.stat-value {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 36px;
+  letter-spacing: 2px;
+  color: var(--txt);
+}

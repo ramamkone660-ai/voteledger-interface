@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap');
+ 
+:root {
+  --bg: #0a0a0f;
+  --bg2: #111118;
+  --bgc: #16161f;
+  --bgc2: #1c1c28;
+  --blue: #3b9eff;
+  --green: #22c55e;
+  --red: #ef4444;
+  --txt: #f0f0f8;
+  --txt2: #8888aa;
+  --bdr: #2a2a3a;
+  --sw: 240px;
+}
+ 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+html, body {
+  height: 100%;
+}
+ 
+body {
+  font-family: 'Rajdhani', sans-serif;
+  background: var(--bg);
+  color: var(--txt);
+  line-height: 1.5;
+}
+ 
+/* Remove default styles from inputs */
+input {
+  font-family: inherit;
+}
+ 
+input:focus {
+  outline: none;
+}
+ 
+/* Animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
